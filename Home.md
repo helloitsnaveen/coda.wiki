@@ -4,6 +4,6 @@ my clone of [soundcloud.](www.soundcloud.com/)
 
 # **Design Documents**
 * [MVPs]()
-* [Schema]()
+* [Schema](https://github.com/helloitsnaveen/coda/wiki/schema)
 
 
