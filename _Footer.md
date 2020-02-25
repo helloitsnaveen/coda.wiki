@@ -1,1 +1,1 @@
-[github]() · [linkedin]() · [email]()
+[github](github.com/helloitsnaveen) · [linkedin]() · [email](helloitsnaveen@gmail.com)
