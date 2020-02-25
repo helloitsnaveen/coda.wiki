@@ -49,3 +49,6 @@
 | id          | integer   | not null, primary key |
 | liker_id    | integer   | not null, foreign key |
 | song_id     | integer   | not null, foreign key |
+
+* foreign key __liker_id__ points to a user
+* foreign key __song_id__ points to a song
