@@ -1,7 +1,7 @@
----
 welcome to **_coda_**, 
 my clone of [soundcloud.](www.soundcloud.com/)
-***
+
+
 # **Design Documents**
 * [MVPs]()
 * [Schema]()
