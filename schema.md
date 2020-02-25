@@ -42,3 +42,10 @@
 
 * comment belongs_to song (song_comment_id)
 * comment belongs_to user (user_comment_id)
+
+ ## _`likes`_
+| **column_name** | **data_type** | **details**               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| liker_id    | integer   | not null, foreign key |
+| song_id     | integer   | not null, foreign key |
