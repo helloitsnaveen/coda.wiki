@@ -1,27 +1,27 @@
 The components are organized as such: 
 * `Root`
-  * `App`
-    * `NavBar`
-    * (main component) 
-    * `Footer`
+    * `App`
+      * `NavBar`
+      * (main component) 
+      * `Footer`
 
 * The following routes will render their associated components between the `NavBar` and the `Footer`
 * `/`
-  * `Splash`
+    * `Splash`
 * `/login`
-  * `SessionForm`
+    * `SessionForm`
 * `/signup`
-  * `SessionForm`
+    * `SessionForm`
 * `/stream`
-  * `SongIndex`
-    * `SongIndexItem`
+    * `SongIndex`
+      * `SongIndexItem`
 * `/users/:userId`
-  * `ProfileComponent`
-  * `SongIndex`
-    * `SongIndexItem`
+    * `ProfileComponent`
+    * `SongIndex`
+      * `SongIndexItem`
 * `/songs/new`
-  * `SongForm`
+    * `SongForm`
 * `/songs/:songId`
-  * `SongShow`
+    * `SongShow`
 * `/songs/:songId/edit`
-  * `SongForm`
+    * `SongForm`
