@@ -1,11 +1,11 @@
-The components are organized as such: 
+#### The components are organized as such: 
 * `Root`
     * `App`
       * `NavBar`
       * (main component) 
       * `Footer`
 
-* The following routes will render their associated components between the `NavBar` and the `Footer`
+#### The following routes will render their associated components between the `NavBar` and the `Footer`
 * `/`
     * `Splash`
 * `/login`
