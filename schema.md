@@ -1,7 +1,7 @@
 # Database Schema 
 
-## _`users`_
-| **column_name**     | **data_type** | **details**                       |
+## `users`
+| **`column_name`**     | **`data_type`** | **`details`**                       |
 |-----------------|-----------|-------------------------------|
 | id              | integer   | not null, primary key         |
 | username        | string    | not null, indexed, uniqueness |
@@ -15,13 +15,13 @@
 * user has_many user comments _(user_comment_id)_
 
 
-## _`songs`_
-| **column_name** | **data_type** | **details**               |
+## `songs`
+| **`column_name`** | **`data_type`** | **`details`**               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | title       | string    | not null              |
 | description | string    | not null              |
-| artist_id   | integer   | not null, foreign key |
+| `artist_id`   | integer   | not null, foreign key |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
@@ -30,25 +30,25 @@
 
 
 
-## _`comments`_ 
-| **column_name**     | **data_type** | **details**               |
+## `comments`
+| **`column_name`**     | **`data_type`** | **`details`**               |
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key |
 | body            | text      | not null              |
-| song_comment_id | integer   | not null, foreign key |
-| user_comment_id | integer   | not null, foreign key |
+| `song_comment_id` | integer   | not null, foreign key |
+| `user_comment_id` | integer   | not null, foreign key |
 | created_at      | datetime  | not null              |
 | updated_at      | datetime  | not null              |
 
 * comment belongs_to song _(song_comment_id)_
 * comment belongs_to user _(user_comment_id)_
 
- ## _`likes`_
-| **column_name** | **data_type** | **details**               |
+ ## `likes`
+| **`column_name`** | **`data_type`** | **`details`**               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| liker_id    | integer   | not null, foreign key |
-| song_id     | integer   | not null, foreign key |
+| `liker_id`    | integer   | not null, foreign key |
+| `song_id`     | integer   | not null, foreign key |
 
 * foreign key _liker_id_ points to a user
 * foreign key _song_id_ points to a song
