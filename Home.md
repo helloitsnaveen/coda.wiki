@@ -1,5 +1,5 @@
 welcome to **_coda_**, 
-my clone of [soundcloud.](www.soundcloud.com/)
+my clone of [soundcloud.](https://soundcloud.com/)
 
 link to: [**CODA**]()
 
