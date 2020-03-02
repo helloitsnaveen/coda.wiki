@@ -11,8 +11,8 @@
 | created_at      | datetime  | not null                      |
 | updated_at      | datetime  | not null                      |
 
-* user has_many songs
-* user has_many user comments _(user_comment_id)_
+* `user` has_many `songs`
+* `user` has_many user comments (`user_comment_id`)
 
 
 ## `songs`
@@ -25,8 +25,8 @@
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-* song belongs_to user _(artist_id)_
-* song has_many song comments _(song_comment_id)_
+* `song` belongs_to user (`artist_id`)
+* `song` has_many song comments (`song_comment_id`)
 
 
 
@@ -40,8 +40,8 @@
 | created_at      | datetime  | not null              |
 | updated_at      | datetime  | not null              |
 
-* comment belongs_to song _(song_comment_id)_
-* comment belongs_to user _(user_comment_id)_
+* `comment` belongs_to song (`song_comment_id`)
+* `comment` belongs_to user (`user_comment_id`)
 
  ## `likes`
 | **`column_name`** | **`data_type`** | **`details`**               |
@@ -50,5 +50,5 @@
 | `liker_id`    | integer   | not null, foreign key |
 | `song_id`     | integer   | not null, foreign key |
 
-* foreign key _liker_id_ points to a user
-* foreign key _song_id_ points to a song
+* foreign key `liker_id` points to a `user`
+* foreign key `song_id` points to a `song`
