@@ -11,7 +11,7 @@
 * `DELETE /api/session` - log out 
 
 ### `songs`
-* `GET /api/songs` - returns _(filtered)_ songs 
+* `GET /api/songs` - returns songs 
 * `GET /api/songs/:song_id` - returns specific song 
 * `POST /api/songs` - create a song 
 * `PATCH /api/songs/:song_id` - edit a song 
